@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>Barbearia Premium</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 40px 20px;
+      background: #1c1c1c;
+    }
+
+    h1 {
+      color: #d4af37;
+      font-size: 38px;
+    }
+
+    section {
+      padding: 25px;
+    }
+
+    .servico {
+      background: #222;
+      margin: 12px auto;
+      padding: 15px;
+      border-radius: 12px;
+      max-width: 400px;
+    }
+
+    button {
+      background: #d4af37;
+      color: black;
+      border: none;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Barbearia Premium</h1>
+    <p>Estilo, qualidade e personalidade.</p>
+  </header>
+
+  <section>
+    <h2>Nossos serviços</h2>
+
+    <div class="servico">
+      Corte de cabelo — 12 €
+    </div>
+
+    <div class="servico">
+      Barba — 8 €
+    </div>
+
+    <div class="servico">
+      Corte + barba — 18 €
+    </div>
+  </section>
+
+  <section>
+    <h2>Horário</h2>
+    <p>Segunda a sábado, das 9h às 19h</p>
+
+    <button onclick="mostrarMensagem()">
+      Marcar horário
+    </button>
+
+    <p id="mensagem"></p>
+  
+  </section>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").innerText =
+        "Entre em contacto para marcar!";
+    }
+  </script>
+
+</body>
+</html>
